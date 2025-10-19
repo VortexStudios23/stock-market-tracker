@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Stock Market Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>📈 Live Stock Market Tracker</h1>
+    <div class="stock-info">
+      <input type="text" id="symbol" placeholder="Enter Stock Symbol (e.g., AAPL)">
+      <button onclick="fetchStockData()">Get Data</button>
+    </div>
+    <div id="stock-details" class="hidden">
+      <h2 id="stock-name"></h2>
+      <p id="stock-price"></p>
+      <canvas id="stock-chart"></canvas>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
